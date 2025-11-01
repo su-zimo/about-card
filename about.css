@@ -1,0 +1,29 @@
+body{
+    margin: 20px;
+
+}
+.mounthoa{
+    width: 130px;
+
+}
+.card{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow:  #2b2839 3px ;
+    text-transform: unset;
+    border-radius: 10px;
+
+    background-color: beige;
+    text-align: center;
+    width: 400px;
+    margin:0 auto;
+    border: hsl(0, 90%, 27%) solid 5pxpx;
+    padding: 20px;
+    display: flex; 
+    justify-content: space-evenly ;
+    text-decoration-color: #2b2839;
+
+}
+.border-red{
+    border: rgb(94, 53, 16) solid 3px;
+border-bottom: solid 6px rgb(94, 53, 16);
+}
